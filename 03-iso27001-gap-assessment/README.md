@@ -6,7 +6,7 @@ Este diretório contém o diagnóstico de aderência (*As-Is* vs. *To-Be*) do **
 
 ## 📊 Gráfico Comparativo de Maturidade (*As-Is* vs. *To-Be*)
 
-![Gráfico de Maturidade ISO 27001](../assets/iso27001-aderencia-chart.png)
+![Gráfico de Maturidade ISO 27001](../assets/iso27001-aderencia-chart.jpg)
 
 > *Nota: O painel dinâmico completo por domínio e o cronograma interativo estão disponíveis em [`ISO27001_Mini_Gap_Assessment.xlsx`](./ISO27001_Mini_Gap_Assessment.xlsx).*
 
