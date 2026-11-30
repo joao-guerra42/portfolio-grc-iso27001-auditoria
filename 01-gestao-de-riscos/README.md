@@ -6,7 +6,7 @@ Este diretório apresenta a identificação, análise qualitativa/quantitativa e
 
 ## 📊 Visão Visual da Matriz de Risco 5x5
 
-![Matriz de Risco 5x5](../assets/matriz-risco-5x5.png)
+![Matriz de Risco 5x5](../assets/matriz-de-risco.jpg)
 
 > *Nota: Para visualizar as fórmulas dinâmicas de cálculo de score e criticidade, consulte a planilha [`Registro_de_Risco_Matriz_5x5.xlsx`](./Registro_de_Risco_Matriz_5x5.xlsx).*
 
